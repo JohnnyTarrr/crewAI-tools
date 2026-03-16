@@ -131,6 +131,9 @@ mongodb = [
 mysql = [
     "pymysql>=1.1.1"
 ]
+polaris-news = [
+    "polaris-news>=0.2.0",
+]
 postgresql = [
     "psycopg2-binary>=2.9.10"
 ]

@@ -75,6 +75,11 @@ from .patronus_eval_tool import (
     PatronusLocalEvaluatorTool,
     PatronusPredefinedCriteriaEvalTool,
 )
+from .polaris_tools.polaris_tools import (
+    PolarisSearchTool,
+    PolarisVerifyTool,
+    PolarisTrendingTool,
+)
 from .pdf_search_tool.pdf_search_tool import PDFSearchTool
 from .pg_search_tool.pg_search_tool import PGSearchTool
 from .qdrant_vector_search_tool.qdrant_search_tool import QdrantVectorSearchTool
